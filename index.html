@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Tasks</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+        .task { background: white; border: 1px solid #ddd; padding: 20px; margin: 15px 0; border-radius: 10px; }
+        h3 { color: #333; margin-top: 0; }
+        input, button { padding: 10px; margin: 5px; border-radius: 5px; border: 1px solid #ccc; }
+        button { background: orange; color: white; border: none; cursor: pointer; font-weight: bold; }
+        button:hover { background: darkorange; }
+    </style>
+</head>
+<body>
+
+<h1>JavaScript Practice Tasks</h1>
+
+<!-- TASK 1: Welcome User -->
+<div class="task">
+    <h3>Task 1: Welcome User</h3>
+    <input type="text" id="name" placeholder="Enter Name">
+    <button onclick="welcomeUser()">Click</button>
+</div>
+
+<!-- TASK 2: Age Checker -->
+<div class="task">
+    <h3>Task 2: Age Checker</h3>
+    <input type="number" id="age" placeholder="Enter Age">
+    <button onclick="checkAge()">Check</button>
+</div>
+
+<!-- TASK 3: Even or Odd -->
+<div class="task">
+    <h3>Task 3: Even or Odd</h3>
+    <input type="number" id="number" placeholder="Enter Number">
+    <button onclick="checkEvenOdd()">Check</button>
+</div>
+
+<!-- TASK 4: Password Checker -->
+<div class="task">
+    <h3>Task 4: Password Checker</h3>
+    <input type="password" id="pass" placeholder="Enter Password">
+    <button onclick="checkPassword()">Check</button>
+    <p><small>Hint: javascript123</small></p>
+</div>
+
+<!-- TASK 8: Login Form -->
+<div class="task">
+    <h3>Task 8: Login Form</h3>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p><small>Hint: admin / 12345</small></p>
+</div>
+
+<script>
+// TASK 1
+function welcomeUser() {
+    let name = document.getElementById("name").value;
+    alert("Welcome, " + name + "!");
+}
+
+// TASK 2
+function checkAge() {
+    let age = parseInt(document.getElementById("age").value);
+    
+    if(age < 13) {
+        alert("Child");
+    } 
+    else if(age >= 13 && age <= 19) {
+        alert("Teenager");
+    }
+    else if(age >= 20 && age <= 59) {
+        alert("Adult");
+    }
+    else {
+        alert("Senior Citizen");
+    }
+}
+
+// TASK 3
+function checkEvenOdd() {
+    let num = parseInt(document.getElementById("number").value);
+    
+    if(num % 2 == 0) {
+        alert("Even");
+    } else {
+        alert("Odd");
+    }
+}
+
+// TASK 4
+function checkPassword() {
+    let pass = document.getElementById("pass").value;
+    let correctPass = "javascript123";
+    
+    if(pass == correctPass) {
+        alert("Access Granted");
+    } else {
+        alert("Access Denied");
+    }
+}
+
+// TASK 8
+function login() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+    
+    let correctUser = "admin";
+    let correctPass = "12345";
+    
+    if(user == correctUser && pass == correctPass) {
+        alert("Login Successful");
+    } 
+    else if(user == correctUser && pass != correctPass) {
+        alert("Wrong Password");
+    }
+    else {
+        alert("User Not Found");
+    }
+}
+</script>
+
+</body>
+</html>
